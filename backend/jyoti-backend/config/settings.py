@@ -36,7 +36,6 @@ INSTALLED_APPS = [
 ]
 
 MIDDLEWARE = [
-    'corsheaders.middleware.CorsMiddleware',
     "django.middleware.security.SecurityMiddleware",
     "whitenoise.middleware.WhiteNoiseMiddleware",
     "corsheaders.middleware.CorsMiddleware",
@@ -135,11 +134,6 @@ SHOP = {
     "address": os.getenv("SHOP_ADDRESS", ""),
 }
 
-CORS_ALLOWED_ORIGINS = [
-    "http://localhost:5173",
-    "http://127.0.0.1:5173",
-]
-
 from corsheaders.defaults import default_methods
 
 CORS_ALLOW_METHODS = (
@@ -151,8 +145,8 @@ CORS_ALLOW_METHODS = (
 import cloudinary
 
 cloudinary.config(
-    cloud_name=config('CLOUDINARY_CLOUD_NAME'),
-    api_key=config('CLOUDINARY_API_KEY'),
-    api_secret=config('CLOUDINARY_API_SECRET'),
+    cloud_name=config('CLOUDINARY_CLOUD_NAME',default=""),
+    api_key=config('CLOUDINARY_API_KEY',default=""),
+    api_secret=config('CLOUDINARY_API_SECRET', default=""),
     secure=True
 )
