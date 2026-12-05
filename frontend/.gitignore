@@ -1,0 +1,21 @@
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment secrets
+.env
+**/.env
+
+# Django
+*.sqlite3
+media/
+
+# React
+node_modules/
+dist/
+build/
+
+# System
+.DS_Store
