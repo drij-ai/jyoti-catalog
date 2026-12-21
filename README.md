@@ -5,10 +5,11 @@ A product catalog website built for a real local electricals shop. The shop owne
 **Live:** https://jyoti-eletric.vercel.app/
 
 ## Features
-- Product catalog for customers to browse
-- Owner panel to add and manage products
-- Upload multiple product images in one go (stored on Cloudinary)
-- [add: search / categories / WhatsApp contact button, if present]
+- Browse products by category with search
+- Live stock and latest prices
+- Order directly on WhatsApp
+- QR code for easy sharing of the catalog
+- Owner login: add and manage products, upload multiple images at once (Cloudinary)
 
 ## Tech Stack
 - **Frontend:** React, Vite (deployed on Vercel)
